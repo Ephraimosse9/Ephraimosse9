@@ -5,7 +5,7 @@
 *Welcome 😏*
 
 
-I am an Electrical Engineer, passionate about research. Currently, I am  building my skills in **deep learning** and **machine learning** while leveraging my electrical engineering background.  
+I am a first year masters student at the Skolkovo Institute of Science and Technology, or Skoltech passionate about research. Currently, I am  building my skills in robotics while leveraging my electrical engineering background.  
 
 This GitHub documents my learning journey with projects and experiments.  
 
@@ -14,10 +14,10 @@ This GitHub documents my learning journey with projects and experiments.
 ---
 
 ### 🔭 Current Focus  
-Deep learning with **PyTorch**, building models from first principles, and exploring machine learning fundamentals.  
+Robotics.  
 
 ### 🎯 Goal  
-Use **machine learning** in **embedded systems** for **renewable energy applications** like solar power. 
+Learn robotics and probably get into physical AI. 
 
 ![Machine Learning + Embedded + Solar GIF](https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif)  
 
@@ -36,16 +36,6 @@ Use **machine learning** in **embedded systems** for **renewable energy applicat
 ### 🌐 Connect with Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-EphraimOsse-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ephraim-osse-99142122a)  
 [![Email](https://img.shields.io/badge/Email-ephraimosse@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ephraimosse@gmail.com)  
- 
-
-
----
-
-### 🚀 Selected Projects  
-- **Linear Regression:** Implementation from first principles vs PyTorch built-ins.  
-- **Binary Classification:** scikit-learn models on `make_moons` and `make_circles`.  
-- **Multi-class Classification:** scikit-learn on `make_blobs` dataset.  
-- **Tiny VGG Replication:** Recreated Tiny VGG in PyTorch on Fashion MNIST & MNIST datasets.  
 
 
 ---
